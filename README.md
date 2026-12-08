@@ -1,7 +1,6 @@
 # EX. NO. 7: DEVELOPING A PROMPT-BASED PERSONAL PRODUCTIVITY APPLICATION
 
-**Date:** `[Enter Date]`  
-**Register No.:** `[Enter Register Number]`
+**Register No.:** `[212224060143]`
 
 ---
 
